@@ -2,9 +2,6 @@
 
 
 Public Class dataMahasiswa
-    Friend Overloads Sub ShowDialog()
-        Throw New NotImplementedException()
-    End Sub
 
     Private Sub dataMahasiswa_Load(
         sender As Object,
@@ -133,6 +130,17 @@ Public Class dataMahasiswa
         TampilData()
 
         MessageBox.Show("Data berhasil diperbarui!")
+
+    End Sub
+
+    Private Sub tambahBtn_Click(
+    sender As Object,
+    e As EventArgs
+) Handles tambahBtn.Click
+
+        Dim form As New createMahasiswa()
+        form.ShowDialog()
+        TampilData()
 
     End Sub
 End Class

@@ -95,9 +95,10 @@ Partial Class createMahasiswa
         ' createMahasiswaLabel
         ' 
         createMahasiswaLabel.AutoSize = True
-        createMahasiswaLabel.Location = New Point(152, 52)
+        createMahasiswaLabel.Font = New Font("Segoe UI", 24.0F, FontStyle.Bold)
+        createMahasiswaLabel.Location = New Point(223, 29)
         createMahasiswaLabel.Name = "createMahasiswaLabel"
-        createMahasiswaLabel.Size = New Size(128, 20)
+        createMahasiswaLabel.Size = New Size(364, 54)
         createMahasiswaLabel.TabIndex = 10
         createMahasiswaLabel.Text = "Create Mahasiswa"
         ' 
@@ -129,9 +130,6 @@ Partial Class createMahasiswa
         PerformLayout()
     End Sub
 
-    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
-    End Sub
 
     Friend WithEvents simpanBtn As Button
     Friend WithEvents kembaliBtn As Button

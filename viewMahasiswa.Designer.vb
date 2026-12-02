@@ -29,14 +29,12 @@ Partial Class viewMahasiswa
         programStudiLabel = New Label()
         NamaLabel = New Label()
         nimLabel = New Label()
-        kembaliBtn = New Button()
-        simpanBtn = New Button()
         SuspendLayout()
         ' 
         ' prodiBox
         ' 
         prodiBox.FormattingEnabled = True
-        prodiBox.Location = New Point(486, 319)
+        prodiBox.Location = New Point(412, 294)
         prodiBox.Name = "prodiBox"
         prodiBox.Size = New Size(288, 28)
         prodiBox.TabIndex = 29
@@ -45,7 +43,7 @@ Partial Class viewMahasiswa
         ' 
         viewMahasiswalabel.AutoSize = True
         viewMahasiswalabel.Font = New Font("Segoe UI", 24F, FontStyle.Bold)
-        viewMahasiswalabel.Location = New Point(354, 49)
+        viewMahasiswalabel.Location = New Point(262, 67)
         viewMahasiswalabel.Name = "viewMahasiswalabel"
         viewMahasiswalabel.Size = New Size(333, 54)
         viewMahasiswalabel.TabIndex = 28
@@ -53,14 +51,14 @@ Partial Class viewMahasiswa
         ' 
         ' namaTxt
         ' 
-        namaTxt.Location = New Point(486, 252)
+        namaTxt.Location = New Point(412, 227)
         namaTxt.Name = "namaTxt"
         namaTxt.Size = New Size(288, 27)
         namaTxt.TabIndex = 27
         ' 
         ' nimTxt
         ' 
-        nimTxt.Location = New Point(486, 196)
+        nimTxt.Location = New Point(412, 171)
         nimTxt.Name = "nimTxt"
         nimTxt.Size = New Size(288, 27)
         nimTxt.TabIndex = 26
@@ -68,7 +66,7 @@ Partial Class viewMahasiswa
         ' programStudiLabel
         ' 
         programStudiLabel.AutoSize = True
-        programStudiLabel.Location = New Point(249, 323)
+        programStudiLabel.Location = New Point(175, 298)
         programStudiLabel.Name = "programStudiLabel"
         programStudiLabel.Size = New Size(104, 20)
         programStudiLabel.TabIndex = 25
@@ -77,7 +75,7 @@ Partial Class viewMahasiswa
         ' NamaLabel
         ' 
         NamaLabel.AutoSize = True
-        NamaLabel.Location = New Point(249, 261)
+        NamaLabel.Location = New Point(175, 236)
         NamaLabel.Name = "NamaLabel"
         NamaLabel.Size = New Size(49, 20)
         NamaLabel.TabIndex = 24
@@ -86,35 +84,17 @@ Partial Class viewMahasiswa
         ' nimLabel
         ' 
         nimLabel.AutoSize = True
-        nimLabel.Location = New Point(249, 204)
+        nimLabel.Location = New Point(175, 179)
         nimLabel.Name = "nimLabel"
         nimLabel.Size = New Size(37, 20)
         nimLabel.TabIndex = 23
         nimLabel.Text = "NIM"
         ' 
-        ' kembaliBtn
-        ' 
-        kembaliBtn.Location = New Point(533, 432)
-        kembaliBtn.Name = "kembaliBtn"
-        kembaliBtn.Size = New Size(129, 52)
-        kembaliBtn.TabIndex = 22
-        kembaliBtn.Text = "Kembali"
-        kembaliBtn.UseVisualStyleBackColor = True
-        ' 
-        ' simpanBtn
-        ' 
-        simpanBtn.Location = New Point(336, 432)
-        simpanBtn.Name = "simpanBtn"
-        simpanBtn.Size = New Size(129, 52)
-        simpanBtn.TabIndex = 21
-        simpanBtn.Text = "Simpan"
-        simpanBtn.UseVisualStyleBackColor = True
-        ' 
         ' viewMahasiswa
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1035, 656)
+        ClientSize = New Size(878, 543)
         Controls.Add(prodiBox)
         Controls.Add(viewMahasiswalabel)
         Controls.Add(namaTxt)
@@ -122,8 +102,6 @@ Partial Class viewMahasiswa
         Controls.Add(programStudiLabel)
         Controls.Add(NamaLabel)
         Controls.Add(nimLabel)
-        Controls.Add(kembaliBtn)
-        Controls.Add(simpanBtn)
         Name = "viewMahasiswa"
         Text = "viewMahasiswa"
         ResumeLayout(False)
@@ -137,6 +115,4 @@ Partial Class viewMahasiswa
     Friend WithEvents programStudiLabel As Label
     Friend WithEvents NamaLabel As Label
     Friend WithEvents nimLabel As Label
-    Friend WithEvents kembaliBtn As Button
-    Friend WithEvents simpanBtn As Button
 End Class

@@ -25,6 +25,7 @@ Partial Class dataMahasiswa
         Label1 = New Label()
         dgvMahasiswa = New DataGridView()
         refreshBtn = New Button()
+        tambahBtn = New Button()
         CType(dgvMahasiswa, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -49,18 +50,28 @@ Partial Class dataMahasiswa
         ' 
         ' refreshBtn
         ' 
-        refreshBtn.Location = New Point(374, 507)
+        refreshBtn.Location = New Point(503, 512)
         refreshBtn.Name = "refreshBtn"
         refreshBtn.Size = New Size(192, 65)
         refreshBtn.TabIndex = 2
         refreshBtn.Text = "Refresh"
         refreshBtn.UseVisualStyleBackColor = True
         ' 
+        ' tambahBtn
+        ' 
+        tambahBtn.Location = New Point(222, 512)
+        tambahBtn.Name = "tambahBtn"
+        tambahBtn.Size = New Size(192, 65)
+        tambahBtn.TabIndex = 3
+        tambahBtn.Text = "Tambah"
+        tambahBtn.UseVisualStyleBackColor = True
+        ' 
         ' dataMahasiswa
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(960, 640)
+        Controls.Add(tambahBtn)
         Controls.Add(refreshBtn)
         Controls.Add(dgvMahasiswa)
         Controls.Add(Label1)
@@ -74,5 +85,6 @@ Partial Class dataMahasiswa
     Friend WithEvents Label1 As Label
     Friend WithEvents dgvMahasiswa As DataGridView
     Friend WithEvents refreshBtn As Button
+    Friend WithEvents tambahBtn As Button
 
 End Class
