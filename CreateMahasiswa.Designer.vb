@@ -95,7 +95,7 @@ Partial Class createMahasiswa
         ' createMahasiswaLabel
         ' 
         createMahasiswaLabel.AutoSize = True
-        createMahasiswaLabel.Font = New Font("Segoe UI", 24.0F, FontStyle.Bold)
+        createMahasiswaLabel.Font = New Font("Segoe UI", 24F, FontStyle.Bold)
         createMahasiswaLabel.Location = New Point(223, 29)
         createMahasiswaLabel.Name = "createMahasiswaLabel"
         createMahasiswaLabel.Size = New Size(364, 54)
@@ -112,7 +112,7 @@ Partial Class createMahasiswa
         ' 
         ' createMahasiswa
         ' 
-        AutoScaleDimensions = New SizeF(8.0F, 20.0F)
+        AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
         Controls.Add(prodiBox)

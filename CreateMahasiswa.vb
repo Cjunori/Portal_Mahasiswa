@@ -5,8 +5,7 @@ Public Class createMahasiswa
     Private Sub simpanBtn_Click(
         sender As Object,
         e As EventArgs
-    )
-
+    ) Handles simpanBtn.Click
         Try
 
             KoneksiDB()
@@ -50,6 +49,8 @@ Public Class createMahasiswa
         End Try
 
     End Sub
-
+    Private Sub kembaliBtn_Click(sender As Object, e As EventArgs) Handles kembaliBtn.Click
+        Me.Close()
+    End Sub
 End Class
 
